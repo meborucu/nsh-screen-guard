@@ -1,7 +1,7 @@
 # The upstream nsh release this repository is pinned to.
-pin = "0.11.1"
-measured = "measured on nsh 0.11.1 (9b9260c), 2026-12-26"
+pin = "0.12.0"
+measured = "measured on nsh 0.12.0 (7b4d3a7), 2027-01-02"
 
 [check]
-question = "Does nsh 0.11.1 still build and pass this repository's checks?"
-answer = "On 2026-12-26, cargo fmt --check, cargo clippy --all-targets -- -D warnings, cargo test, nsh test tests/app, and scripts/check-package.sh passed on Linux. cargo check passed for aarch64-linux-android and x86_64-pc-windows-gnu. The Apple targets were not checked on that machine: it has no Apple SDK or clang."
+question = "Does nsh 0.12.0 still build and pass this repository's checks?"
+answer = "On 2027-01-02, cargo fmt --check, cargo clippy --all-targets -- -D warnings, cargo test, nsh test tests/app, and scripts/check-package.sh passed on Linux. cargo check passed for aarch64-linux-android and x86_64-pc-windows-gnu. The Apple targets were not checked on that machine: it has no Apple SDK or clang."
